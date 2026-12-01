@@ -1,0 +1,26 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="MainPanel" style="background-color: rgb(62, 75, 103); flex-grow: 1; -unity-font-definition: url(&quot;project://database/Assets/Art/Fonts/m5x7.ttf?fileID=12800000&amp;guid=5259e99d75533b546949d9c34b182e05&amp;type=3#m5x7&quot;); font-size: 20px; -unity-text-align: upper-center; padding-left: 0;">
+        <ui:Label text="DREAMBOX&#x9;" name="Title" style="-unity-font-definition: url(&quot;project://database/Assets/Art/Fonts/m5x7.ttf?fileID=12800000&amp;guid=5259e99d75533b546949d9c34b182e05&amp;type=3#m5x7&quot;); font-size: 30px; color: rgb(203, 208, 219); -unity-text-align: upper-center;" />
+        <ui:VisualElement name="CreditsPanel" style="flex-grow: 1; padding-left: 16px; color: rgb(148, 149, 150);">
+            <ui:VisualElement name="GameDesignVE" style="flex-grow: 1; flex-direction: row;">
+                <ui:Label text="Game Design" name="GameDesignKey" style="flex-grow: 1; flex-basis: 25%;" />
+                <ui:Label text="ActiveLab Games" name="GameDesignValue" style="flex-basis: 75%; -unity-text-align: upper-center; -unity-font-style: bold;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="ProgrammingVE" style="flex-grow: 1; flex-direction: row;">
+                <ui:Label text="Programming" name="ProgrammingKey" style="flex-grow: 1; flex-basis: 25%;" />
+                <ui:Label text="ActiveLab Games" name="ProgrammingValue" style="flex-basis: 75%; -unity-text-align: upper-center; -unity-font-style: bold;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="2DArtVE" style="flex-grow: 1; flex-direction: row;">
+                <ui:Label text="2D Art" name="2DArtKey" style="flex-grow: 1; flex-basis: 25%;" />
+                <ui:Label text="Active Lab Games" name="2DArtValue" style="flex-basis: 75%; -unity-text-align: upper-center; -unity-font-style: bold;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="MusicVE" style="flex-grow: 1; flex-direction: row;">
+                <ui:Label text="Music" name="MusicKey" style="flex-grow: 1; flex-basis: 25%;" />
+                <ui:Label text="Jean L." name="MusicValue" style="flex-basis: 75%; -unity-text-align: upper-center; -unity-font-style: bold;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="BottomPanel" style="flex-grow: 0;">
+            <ui:Button text="Next" name="NextButton" style="color: rgb(213, 221, 240); background-color: rgba(188, 188, 188, 0); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; -unity-font-style: bold;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

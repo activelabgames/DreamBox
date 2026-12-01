@@ -1,0 +1,13 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="MainPanel" style="background-color: rgb(62, 75, 103); flex-grow: 1;">
+        <ui:Label text="DREAMBOX&#x9;" name="Title" style="-unity-font-definition: url(&quot;project://database/Assets/Art/Fonts/m5x7.ttf?fileID=12800000&amp;guid=5259e99d75533b546949d9c34b182e05&amp;type=3#m5x7&quot;); font-size: 30px; color: rgb(203, 208, 219); -unity-text-align: upper-center;" />
+        <ui:VisualElement name="MenuPanel" style="flex-grow: 1; padding-left: 20px;">
+            <ui:Button text="Play&#x9;" name="Play" style="color: rgb(156, 156, 156); -unity-font-definition: url(&quot;project://database/Assets/Art/Fonts/m5x7.ttf?fileID=12800000&amp;guid=5259e99d75533b546949d9c34b182e05&amp;type=3#m5x7&quot;); font-size: 16px; background-color: rgba(188, 188, 188, 0); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; -unity-text-align: middle-left;" />
+            <ui:Button text="Credits" name="Credits" style="color: rgb(156, 156, 156); -unity-font-definition: url(&quot;project://database/Assets/Art/Fonts/m5x7.ttf?fileID=12800000&amp;guid=5259e99d75533b546949d9c34b182e05&amp;type=3#m5x7&quot;); font-size: 16px; background-color: rgba(188, 188, 188, 0); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; -unity-text-align: middle-left;" />
+            <ui:Button text="Exit" name="Exit" style="color: rgb(156, 156, 156); -unity-font-definition: url(&quot;project://database/Assets/Art/Fonts/m5x7.ttf?fileID=12800000&amp;guid=5259e99d75533b546949d9c34b182e05&amp;type=3#m5x7&quot;); font-size: 16px; background-color: rgba(188, 188, 188, 0); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; -unity-text-align: middle-left;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="BottomPanel" style="flex-grow: 1; background-color: rgb(62, 75, 103);">
+        <ui:Toggle name="Music" value="true" toggle-on-label-click="true" text="Music" style="-unity-font-definition: url(&quot;project://database/Assets/Art/Fonts/m5x7.ttf?fileID=12800000&amp;guid=5259e99d75533b546949d9c34b182e05&amp;type=3#m5x7&quot;); font-size: 16px; color: rgb(156, 156, 156); align-self: flex-end;" />
+    </ui:VisualElement>
+</ui:UXML>
